@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{D66A72BB48987322}Sounds/RadioBroadcast/Samples/CulttiPeltojenKuningas.snd"
+ Configurations {
+  SNDResourceClass PC {
+   AudioFile "{43ED36371BB99C79}Sounds/RadioBroadcast/Samples/CulttiPeltojenKuningas.wav"
+   TargetFormat OPUS
+  }
+  SNDResourceClass XBOX_ONE : PC {
+  }
+  SNDResourceClass XBOX_SERIES : PC {
+  }
+  SNDResourceClass PS4 : PC {
+  }
+  SNDResourceClass PS5 : PC {
+  }
+  SNDResourceClass HEADLESS : PC {
+  }
+ }
+}

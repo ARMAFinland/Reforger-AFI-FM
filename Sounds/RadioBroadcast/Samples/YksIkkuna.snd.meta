@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{EF62F4AE53203F8F}Sounds/RadioBroadcast/Samples/YksIkkuna.snd"
+ Configurations {
+  SNDResourceClass PC {
+   AudioFile "{7AE5B0220001D0D4}Sounds/RadioBroadcast/Samples/YksIkkuna.wav"
+   TargetFormat OPUS
+  }
+  SNDResourceClass XBOX_ONE : PC {
+  }
+  SNDResourceClass XBOX_SERIES : PC {
+  }
+  SNDResourceClass PS4 : PC {
+  }
+  SNDResourceClass PS5 : PC {
+  }
+  SNDResourceClass HEADLESS : PC {
+  }
+ }
+}

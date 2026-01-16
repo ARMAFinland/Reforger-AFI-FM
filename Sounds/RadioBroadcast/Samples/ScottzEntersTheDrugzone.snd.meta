@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{289A79BE235337EF}Sounds/RadioBroadcast/Samples/ScottzEntersTheDrugzone.snd"
+ Configurations {
+  SNDResourceClass PC {
+   AudioFile "{BD1D3D327072D8B4}Sounds/RadioBroadcast/Samples/ScottzEntersTheDrugzone.wav"
+   TargetFormat OPUS
+  }
+  SNDResourceClass XBOX_ONE : PC {
+  }
+  SNDResourceClass XBOX_SERIES : PC {
+  }
+  SNDResourceClass PS4 : PC {
+  }
+  SNDResourceClass PS5 : PC {
+  }
+  SNDResourceClass HEADLESS : PC {
+  }
+ }
+}

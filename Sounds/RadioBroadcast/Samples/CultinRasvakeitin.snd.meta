@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{4CA7EBD874F69202}Sounds/RadioBroadcast/Samples/CultinRasvakeitin.snd"
+ Configurations {
+  SNDResourceClass PC {
+   AudioFile "{D920AF5427D77D59}Sounds/RadioBroadcast/Samples/CultinRasvakeitin.wav"
+   TargetFormat OPUS
+  }
+  SNDResourceClass XBOX_ONE : PC {
+  }
+  SNDResourceClass XBOX_SERIES : PC {
+  }
+  SNDResourceClass PS4 : PC {
+  }
+  SNDResourceClass PS5 : PC {
+  }
+  SNDResourceClass HEADLESS : PC {
+  }
+ }
+}
